@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp/
+logs/
+results/
+artifacts/
+data/
+.env
+.env.*
+.vscode/
